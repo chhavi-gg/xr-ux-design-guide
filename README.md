@@ -8,6 +8,8 @@ It's for designers coming from screens, and for developers who have to make the 
 
 > **About the numbers.** Where a number comes from a platform's own guidance, it is linked. The rest is labelled as a rule of thumb. Test everything on a real person wearing a real headset.
 
+![See it, hit it, stay comfortable, test it, fix one thing](docs/how.jpg)
+
 ## Contents
 
 1. [Five rules to remember](#five-rules-to-remember)
