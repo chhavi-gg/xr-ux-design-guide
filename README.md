@@ -4,7 +4,13 @@ How to design AR and VR that people can use without getting tired, lost or sick.
 
 ![Main content belongs in the central 41 degrees of view](docs/01-field-of-view.svg)
 
-It's for designers coming from screens, and for developers who have to make the decisions themselves.
+| Before you start | |
+| --- | --- |
+| **Who it's for** | Designers, developers and students planning an AR or VR idea. No code needed |
+| **Know first** | Nothing |
+| **Why it matters** | If people feel sick or lost, it doesn't matter how good your 3D looks |
+| **At the end** | Clear sizes and distances, and checklists you can use on your own project |
+| **Time and cost** | About 1 hour, free |
 
 > **About the numbers.** Where a number comes from a platform's own guidance, it is linked. The rest is labelled as a rule of thumb. Test everything on a real person wearing a real headset.
 
@@ -148,6 +154,20 @@ Five people will show you most of the big problems.
 3. Say nothing. Write down where they look first and where they reach.
 4. Stop at once if someone feels unwell. Don't let them push through.
 5. Ask: "What did you think would happen?" It is more useful than "Did you like it?"
+
+## Three ideas to try
+
+- **Easy:** Take one phone screen you know and draw where its parts would go in VR.
+- **Medium:** Use the checklists on any VR app and write down three problems.
+- **Harder:** Test a paper version of your idea on five people, change one thing, and test again.
+
+## Where this is used at work
+
+XR designers use it directly. Developers in small teams make these decisions too, often without a designer.
+
+## Next step
+
+Try the ideas in [WebXR Lessons](https://github.com/chhavi-gg/webxr-lessons), or see the whole route in [the AR/VR path](https://github.com/chhavi-gg/xr-developer-roadmap).
 
 ## Official guidance
 
