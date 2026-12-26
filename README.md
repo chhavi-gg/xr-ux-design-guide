@@ -158,3 +158,5 @@ Five people will show you most of the big problems.
 ## Licence
 
 MIT. See [LICENSE](LICENSE). The linked guidelines belong to their publishers. Numbers were checked in December 2026.
+
+Headset photo on the cover: "Vision Pro - Facing right" by Hay Kranen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Facing_right.jpg), cropped and placed on white.
